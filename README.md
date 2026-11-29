@@ -1,6 +1,8 @@
 # reachable
 
-AI Studio applet built with [Next.js](https://nextjs.org) 15, React 19, TypeScript, and Tailwind CSS v4. Integrates with the [Google Gen AI SDK](https://www.npmjs.com/package/@google/genai) for Gemini-powered features.
+AI Studio applet built with [Next.js](https://nextjs.org) 15, React 19, TypeScript, and Tailwind CSS v4.
+
+<img width="1919" height="894" alt="image" src="https://github.com/user-attachments/assets/a50635e9-aaf7-4347-ab82-1bb5e86c7f15" />
 
 ## Tech Stack
 
