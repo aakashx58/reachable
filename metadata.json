@@ -1,0 +1,6 @@
+{
+  "name": "Reachable",
+  "description": "Signal-led outbound hero showcase watching buying signals, crafting AI first lines, and tracking replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
